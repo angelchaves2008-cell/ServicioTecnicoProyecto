@@ -1,0 +1,181 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Barra de navegación */
+
+.barra {
+    background: #1e3a8a;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .barra .marca {
+        color: #fff;
+        font-size: 20px;
+        font-weight: 600;
+        padding: 16px 0;
+    }
+
+    .barra nav a {
+        color: #dbeafe;
+        text-decoration: none;
+        padding: 18px 16px;
+        display: inline-block;
+    }
+
+        .barra nav a:hover {
+            background: #1d4ed8;
+            color: #fff;
+        }
+
+/* Contenido */
+
+.contenido {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+.tarjeta {
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+    margin-bottom: 24px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+/* Formularios */
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input[type=text], input[type=password], select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+    input[type=text]:focus, input[type=password]:focus, select:focus {
+        outline: 2px solid #3b82f6;
+        border-color: #3b82f6;
+    }
+
+.btn {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 16px;
+    margin-right: 6px;
+}
+
+    .btn:hover {
+        background: #1d4ed8;
+    }
+
+.btn-sec {
+    background: #64748b;
+}
+
+    .btn-sec:hover {
+        background: #475569;
+    }
+
+.mensaje {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #b45309;
+}
+
+/* Tablas */
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .tabla th {
+        background: #1e3a8a;
+        color: #fff;
+        text-align: left;
+        padding: 10px;
+    }
+
+    .tabla td {
+        padding: 10px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .tabla tr:hover td {
+        background: #eff6ff;
+    }
+
+    .tabla a {
+        color: #2563eb;
+        text-decoration: none;
+        font-weight: 600;
+        margin-right: 8px;
+    }
+
+        .tabla a:hover {
+            text-decoration: underline;
+        }
+
+/* Login */
+
+.login-fondo {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+.login-caja {
+    background: #fff;
+    width: 340px;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+    .login-caja h2 {
+        text-align: center;
+        margin-bottom: 4px;
+    }
+
+    .login-caja p {
+        text-align: center;
+        color: #64748b;
+        margin-top: 0;
+    }
+
+    .login-caja .btn {
+        width: 100%;
+        margin-right: 0;
+    }
